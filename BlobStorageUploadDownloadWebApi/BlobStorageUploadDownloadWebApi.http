@@ -1,0 +1,6 @@
+@BlobStorageUploadDownloadWebApi_HostAddress = http://localhost:5111
+
+GET {{BlobStorageUploadDownloadWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
